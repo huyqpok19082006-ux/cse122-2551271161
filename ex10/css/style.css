@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.the-form {
+    width: 668px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.the-form header {
+    background-color: #0f766e;
+    color: #ffffff;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.the-form header p {
+    font-size: 14px;
+}
+
+.the-form form {
+    padding: 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.o-nhap {
+    display: flex;
+    flex-direction: column;
+}
+
+.o-nhap label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.o-nhap input,
+.o-nhap select,
+.o-nhap textarea {
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+.o-nhap textarea {
+    resize: vertical;
+}
+
+.o-nhap input:focus,
+.o-nhap select:focus,
+.o-nhap textarea:focus {
+    outline: none;
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+form > .o-nhap {
+    margin-bottom: 16px;
+}
+
+.dong-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.dong-checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+}
+
+.dong-checkbox label {
+    font-size: 14px;
+}
+
+.dong-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.dong-nut button {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #0f766e;
+    color: #ffffff;
+}
+
+.nut-gui:hover {
+    background-color: #115e59;
+}
+
+.nut-nhap-lai {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.nut-nhap-lai:hover {
+    background-color: #cbd5e1;
+}
