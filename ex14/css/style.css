@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+header {
+  background-color: #2E7D32;
+  text-align: center;
+  padding: 18px;
+}
+
+header h1 {
+  color: #FFEB3B;
+  font-size: 24px;
+}
+
+.dan-nhap {
+  color: #1b5e20;
+  font-style: italic;
+  font-weight: bold;
+  border-bottom: 1px solid #e0e0df;
+  padding: 14px 24px;
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 28px 24px;
+}
+
+.the {
+  border: 1px solid #e0e6df;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: 158px;
+  object-fit: cover;
+  border-bottom: 3px solid #2E7D32;
+}
+
+.the h2 {
+  font-size: 15px;
+  color: #2E7D32;
+  padding: 10px 12px 4px;
+}
+
+.the p {
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 0 12px 12px;
+}
+
+.the.noi-bat {
+  box-shadow: 0 6px 16px rgba(46, 125, 50, 0.35);
+  transform: translateY(-4px);
+}
+
+@media (max-width: 768px) {
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+  }
+}
