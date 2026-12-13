@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20 - Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1 class="tieu-de">Phòng thí nghiệm hiệu ứng ảnh</h1>
+  <p class="mo-ta">CSS3 Filter &amp; Transform &mdash; 13 hiệu ứng</p>
+
+  <svg class="svg-an" width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.02 0.08" numOctaves="2" seed="3" result="nhieu"/>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="25" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <div class="khung-anh">
+    <img id="anh" class="gray" src="images/hoahong.gif" alt="Hoa hồng">
+    <p class="chu-nghieng">Special For You</p>
+  </div>
+
+  <div class="thanh-nut">
+    <button type="button" class="nut hieu-ung dang-chon" data-hieu-ung="gray">Gray</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="xray">Xray</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="invert">Invert</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="fliph">FlipH</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="flipv">FlipV</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="glow">Glow</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="shadow">Shadow</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="bold-shadow">Bold Shadow</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="drop-shadow">DropShadow</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="blur">Blur</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="wave">Wave</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="mask">Mask</button>
+    <button type="button" class="nut hieu-ung" data-hieu-ung="alpha">Alpha</button>
+  </div>
+
+  <script>
+    const anh = document.getElementById('anh');
+    const cacNut = document.querySelectorAll('.nut.hieu-ung');
+
+    cacNut.forEach(function (nut) {
+      nut.addEventListener('click', function () {
+        cacNut.forEach(function (n) { n.classList.remove('dang-chon'); });
+        nut.classList.add('dang-chon');
+        anh.className = nut.dataset.hieuUng;
+      });
+    });
+  </script>
+</body>
+</html>
